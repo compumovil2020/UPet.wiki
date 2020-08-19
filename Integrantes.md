@@ -19,3 +19,37 @@ PHP
 HTML5
 CSS3
 Javascript
+
+## Sergio Posada Henao
+
+<img src= "https://i.ibb.co/zbg4nHC/sergio.jpg" width="200" height="250"/>
+
+Estudiante de 9no semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana
+Me enfoco en el desarrollo web en lenguajes como Javascript, HTML  y CSS. También en desarrollo de software en lenguajes como C++ y Python.
+
+Skills
+Java
+C++
+HTML
+Javascript
+CSS
+Typescript
+Python
+
+## David Herrera Caicedo
+
+<img src= "https://i.ibb.co/TTt2fgg/david.jpg" width="200" height="250"/>
+
+Estudiante de 9no semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
+Me enfoco en la computación gráfica y en el desarrollo de páginas y aplicaciones web en lenguajes de programación como HTML y Javascript, en frameworks como Spring.
+
+Skills
+C++
+Java
+MySQL
+OpenGL
+Python
+HTML5
+CSS3
+Javascript
+C#
