@@ -1,7 +1,6 @@
 # Bienvenidos a la wiki de UPET!
 
-ECCO es un proyecto basado en servicios web enfocada a la comercialización de planes de Turismo Ecológico, ECCO propone proporcionar un portal Web que permita mediar transacciones de negocio entre proveedores de servicios de
-turismo ecológico y las personas interesadas en acceder a dichos servicios.
+UPet es un proyecto basado en programacion movil enfocada a ofrecer facilidades a los duenos para cuidar de mascotas, Upet propone proporcionar un portal Web que permita mediar el encuentro entre proveedores de bienes y servicios veterinarios con las personas interesadas en acceder a dichos servicios.
 
 # ¿Quiénes somos?
 
