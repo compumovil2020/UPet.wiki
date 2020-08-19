@@ -1,6 +1,6 @@
 # Bienvenidos a la wiki de UPET!
 
-UPet es un proyecto basado en programacion movil enfocada a ofrecer facilidades a los duenos para cuidar de mascotas, Upet propone proporcionar un portal Web que permita mediar el encuentro entre proveedores de bienes y servicios veterinarios con las personas interesadas en acceder a dichos servicios.
+El sistema uPet consiste en facilitar a los usuarios que tienen mascota, una forma de tener control sobre todas las necesidades que tienen sus animales (veterinaria, comida, etc). También el sistema permitirá a los usuarios registrar mascotas perdidas en caso de que esto suceda con el fin de que el resto de personas que hagan uso de esta aplicación difundan esta mascota extraviada.
 
 # ¿Quiénes somos?
 
