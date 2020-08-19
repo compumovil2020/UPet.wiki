@@ -6,7 +6,7 @@ Tengo 20 años, nací en Bogotá, cundinamarca. Estudié en siete colegios difer
 
 ## Michael Steven Rincon
 
-<img src= "https://i.ibb.co/zbg4nHC/sergio.jpg" width="200" height="250"/>
+<img src= "https://i.ibb.co/DrJyPK9/michael.jpg" width="200" height="250"/>
 
 Estudiante de Ingeniería de sistemas de la Pontificia Universidad Javeriana. Me enfoco en el desarrollo de paginas y aplicaciones web en lenguajes de programación como HTML, PHP y Javascript, en frameworks como Angular .
 
