@@ -53,3 +53,10 @@ HTML5
 CSS3
 Javascript
 C#
+
+## Daniel Fernandez
+
+<img src= "https://i.ibb.co/CMVPmRT/daniel.jpg" width="200" height="250"/>
+
+Estudiante de  Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
+Me enfoco en el desarrollo de páginas y aplicaciones web en lenguajes de programación como HTML y Javascript, en frameworks como Spring.
