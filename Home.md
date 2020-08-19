@@ -7,4 +7,4 @@ UPet es un proyecto basado en programacion movil enfocada a ofrecer facilidades 
 Nos hacemos llamar Los descarriados, somos un grupo de cuatro estudiantes de ingeniería de sistemas de la Pontificia Universidad Javeriana interesados en el desarrollo movil y tecnologias web. Nos gusta programar y aprovechar el tiempo.
 
 # Logo grupo
-<img src= "https://png.pngtree.com/element_our/png_detail/20180926/pets-vector-logo-template-this-cat-and-dog-logo-could-be-png_113817.jpg" width="300" height="250"/>
+<img src= "https://github.com/compumovil2020/UPet/blob/master/logo.jpeg" width="300" height="250"/>
