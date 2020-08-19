@@ -54,9 +54,21 @@ CSS3
 Javascript
 C#
 
-## Daniel Fernandez
+## Daniel Fernandez Ulloa
 
 <img src= "https://i.ibb.co/CMVPmRT/daniel.jpg" width="200" height="250"/>
 
-Estudiante de  Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
-Me enfoco en el desarrollo de páginas y aplicaciones web en lenguajes de programación como HTML y Javascript, en frameworks como Spring.
+Estudiante de 9no semestre de Ingeniería de sistemas de la Pontificia Universidad Javeriana. Me enfoco en el desarrollo de páginas y aplicaciones web en lenguajes de programación como HTML, CSS, PHP y JavaScript, en frameworks como SpringBoot, Angular y .NET. También en desarrollo de software en lenguajes como C++ y Java.
+
+Skills
+C++
+C
+C#
+Java
+MySQL
+Java
+PHP
+HTML5
+CSS3
+Javascript
+R
